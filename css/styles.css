@@ -43,6 +43,7 @@ body {
 }
 .menu-link:hover {
   color: var(--color-brand);
+  font-weight: 600;
 }
 .hero-title {
   font-size: 48px;
@@ -53,6 +54,30 @@ body {
   font-size: 34px;
   font-weight: 700;
 }
-.about-text {
+.about-text:not(:last-child) {
   margin-bottom: 30px;
+}
+/*Skills-section*/
+.skills {
+  text-align: center;
+}
+.skills-list {
+  display: flex;
+  justify-content: center;
+  gap: 142px;
+  margin-top: 50px;
+  flex-wrap: wrap;
+}
+.skill img {
+  width: 80px;
+  height: 80px;
+}
+.skill p {
+  font-size: 14px;
+  font-weight: 700;
+  color: #828282;
+  margin-top: 0;
+}
+.icons {
+  margin-bottom: 25px;
 }
